@@ -1,0 +1,102 @@
+## 📄 **Spec: ASCII Art Vector-like Library**
+
+### Overview
+
+You want a **Python library** that allows working with **ASCII art primitives** (small-to-medium ASCII artworks of common objects) and treat them like **vector objects** in a graphics editor. The whole system operates on a **character-based grid canvas**, where each position corresponds to one monospace character.
+
+The library should expose an **API/language** for programmatic control, designed to be easily used via CLI or by an LLM.
+
+---
+
+### 🖋️ **Core Concepts**
+
+#### 1. **Canvas**
+
+* A rectangular grid of characters (monospace) acting as the drawing surface.
+* User specifies width × height.
+* Coordinate system: origin `(0,0)` at top-left.
+* Each grid cell represents one character.
+
+#### 2. **ASCII Primitives**
+
+* Predefined ASCII art pieces (“primitives”) such as:
+
+  * cat
+  * building
+  * monster
+  * skull
+  * computer
+  * MS-DOS window
+* Each primitive has:
+
+  * a multi-line ASCII string representation
+  * a defined **central point** for placement reference
+
+#### 3. **Placement & Manipulation**
+
+* Place a primitive at a specific `(x,y)` on the canvas.
+
+  * Central point of the primitive aligns to `(x,y)`.
+* Overlapping is allowed; later drawings overwrite previous canvas content at overlapping grid cells.
+* Support repeated stamping of primitives.
+
+---
+
+### 🧰 **Features**
+
+✅ Place a primitive at a specified `(x,y)`
+✅ Stamp primitives repeatedly at cursor positions
+✅ “Step-and-repeat”: place primitives along a path (e.g., diagonal line, fixed offset)
+✅ Fill an area with a primitive (as a pattern)
+✅ Support overlapping layers as described above
+✅ CLI/command-language interface to send commands like:
+
+```
+place cat at 5,10
+repeat monster from 0,0 to 20,20 step 2,2
+fill building in area 0,0 to 50,30
+```
+
+---
+
+### 🧩 **Questions To Resolve**
+
+1. What file format(s) should the canvas output support? Plaintext only, or also ANSI-colored text, or image formats (PNG/SVG)?
+2. Should the primitives be rotatable/flippable, or only placed as-is?
+3. Should the canvas support undo/redo operations?
+4. Should the library also support defining new primitives at runtime (e.g., user provides their own ASCII art)?
+5. Should the step-and-repeat support patterns beyond simple linear (e.g., circular, spiral)?
+6. How should “fill” behave if the area size is not a perfect multiple of the primitive’s size — crop or wrap?
+7. Do you expect concurrency or multiple canvases at once, or is one active canvas sufficient?
+8. Should the command-language be minimal and declarative, or closer to an imperative scripting language?
+
+---
+
+### 🖇️ **Deliverables**
+
+* Python library (installable via pip) with:
+
+  * Core canvas class
+  * Primitive loader and manager
+  * Command parser/dispatcher
+* CLI tool exposing the library functions
+* Documentation with command language spec and examples
+
+---
+
+### Suggested Name
+
+Some possible names:
+
+* `asciivector`
+* `textstamp`
+* `ascii-canvas`
+* `monodraw-py`
+
+---
+
+Things to think about:
+
+* an example of the library’s API
+* an example of a command-line session
+* a roadmap of incremental milestones
