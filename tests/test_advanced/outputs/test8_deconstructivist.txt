@@ -1,0 +1,61 @@
+
+
+  Test 8: Deconstructivist Movement (1980s)
+
+
+
+               ┌────────────────────
+                  │ ERROR: SLEEP.EXE HA
+          FRA        │ FATAL EXCEPTION 0x6   ─────────────────────┐
+                        │                       S ENCOUNTERED        │
+                           │  ████████    ██████   66  │  │   │   │   │ │ │   │   └─ NULL
+                              │  ██    ██    ██        │  │   │   │   │   ││  └─ NULL
+                                 │  ██ ◉GM██    ██ ◉◉  │ █│   │███│███│   └─ NULL
+                │  ██████████  ██████                  │  │ ██│   │█  └─█NULL    │
+                   │  ██ ╲    ╱  ██ ╲                  │  │   │██ └─ NULL◉ ██       │
+     ☠                │  ██  ╲  ╱   ██  ╲     ████  ███│██│███└─ NULL
+     ├─ if  DEAD         │  ██   ╲╱    ██   ╲╱    ╱  ██│╲ └─ NULL     │
+     │  ├─ for (;;)💀💀       │  ██▄▄▄▄▄▄▄  ██▄▄▄▄▄   ╱  └─█NULL ╱         │
+     │  │   ├─ while(horror)☠  │     ███        ███        ██   ╲ENT        │
+     │  │   │   ├─ spawn(demon)👹👹 │    ██ ██      ██ ██   ▄▄  ██▄▄▄▄▄▄▄        │
+     │  │   │   ││  ├─█malloc(VOID)🕳 █                              ███           │
+     │  │   │   │   │   ├─ memcpy(CHAOS)💥💥                            ██ ██          │
+     │  │   │   │   ED  │   ├─ free(SOUL)💀💀    █    ██   ██         │
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Deconstructivism: Fragmentation, non-linear narrative, architectural disruption
+

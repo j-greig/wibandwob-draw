@@ -1,0 +1,19 @@
+# WibWob Draw Advanced Design Movement Test Suite Dependencies
+
+# Core ASCII Art and Terminal Rendering
+asciimatics>=1.15.0
+
+# CLI Framework
+typer>=0.12.0
+
+# Image Processing (for PNG export functionality)
+Pillow>=10.0.0
+
+# Optional: Enhanced Typography (PyFiglet integration)
+pyfiglet>=1.0.0
+
+# Development Dependencies (for testing)
+pytest>=7.0.0
+
+# Optional: Color Support
+colorama>=0.4.6

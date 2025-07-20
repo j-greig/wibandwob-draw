@@ -36,3 +36,57 @@ Each hypenated daylog should start with `---\n\n## Month DD YYYY` and end with `
   - Test 6: Pattern fill with primitives - excellent grid layout and visual feedback
   - Test 7: Step repeat diagonal - natural language command parsing successful
   - All exported files generated in outputs/ folder proving export functionality
+- Created comprehensive spec compliance analysis @prds/spec-compliance-analysis.md
+  - Overall assessment: ~75% spec compliance with excellent core functionality (upgraded due to primer symlink)
+  - "WibWob Draw achieves strong core functionality alignment with original ChatGPT specification"
+  - AI-friendliness score: 8.5/10 for natural language command parsing and visual feedback
+  - Identified major hurdles: library architecture, export system, primitive catalog, command grammar
+  - Recommended Asciimatics wrapper approach preserving animation capabilities
+- Symlinked huge primer catalog from /Users/james/Repos/infinite-agentic-loop/claude-prompt-streamer/primers @./primers
+  - Solved primitive catalog requirement completely with 50+ diverse ASCII primitives
+  - Includes monsters, cats, 3D shapes, tech elements, WibWob portraits, and metadata system
+- Created advanced design movement test suite @tests/advanced/ with 10 graphic design history experiments
+  - Test 1: 19th Century Calligram (spiral text placement)
+  - Test 2: Swiss Modernist Grid (1950s clean geometry)
+  - Test 3: Dada Collage (1920s chaos/randomness)
+  - Test 4: Bauhaus Constructivism (geometric functionality)
+  - Test 5: Raygun Magazine (1990s chaotic typography)
+  - Test 6: Early 2000s Web Design (table/frame layouts)
+  - Test 7: Memphis Design (1980s postmodern patterns)
+  - Test 8: Deconstructivist (fragmented architecture)
+  - Test 9: Zine/Punk Aesthetic (DIY rough edges)
+  - Test 10: Digital Brutalism (raw geometric blocks)
+  - Comprehensive documentation @tests/advanced/ADVANCED_README.md and results tracking
+  - Each test demonstrates progressive complexity and historical design movement recreation
+- Fixed critical line break bug in advanced test suite export function @tests/test_advanced/test_design_movements.py
+  - Changed `'\\n'` to `'\n'` in export function - was writing literal backslash-n instead of newlines
+  - All 10 design movement tests now export properly formatted text files
+- Added dual PNG image export functionality using PIL/Pillow
+  - `export_canvas_to_image()` function with multiple color schemes (terminal, classic, paper, matrix)
+  - Cross-platform monospace font detection (Monaco/DejaVu/Consolas)
+  - Each of 10 design movement tests now exports both TXT and PNG files
+  - Updated requirements.txt with Pillow>=10.0.0 dependency
+- Created comprehensive Asciimatics export documentation @/Users/james/.claude/commands/asciimatics-docs
+  - Documents Screen.get_from() method and 4-tuple return format
+  - Critical gotchas: line break bug, empty cell handling, no built-in export methods
+  - Image export patterns and color scheme examples
+  - Based on 17 successful test implementations across 3 test suites
+- Fixed primer loading to skip markdown headers (# to #####) in both test suites
+  - Markdown headers provide internal creative instructions and should never be output to frontend
+  - Updated load_primer() and load_primitive() functions to filter out lines starting with #
+  - Ensures clean ASCII art output without internal documentation leaking through
+- Implemented comprehensive VHS terminal recording system @tests/recordings/
+  - Researched asciinema vs VHS - chose VHS for programmatic automation capabilities
+  - Created complete recording infrastructure with tape scripts and automation
+  - Generated 12 VHS tape files: individual tests (test1-test10) + complete demo sequence
+  - Python automation script @tests/recordings/record_demos.py with CLI interface (requires typer)
+  - Shell script alternatives @tests/recordings/record_all.sh and status.sh (no dependencies)
+  - Comprehensive documentation @tests/recordings/README.md covering setup, usage, customization
+  - Complete recordings test suite ready for generating GIF/MP4 demos of 150+ years of design history
+  - Integration ready for CI/CD and portfolio generation with multiple execution options
+- Enhanced recording scripts with optional format parameter support
+  - Shell script: `./record_all.sh [gif|mp4|webm]` with format validation and dynamic tape modification
+  - Python script: `--format` option for both record-all and record-single commands
+  - Runtime tape file modification preserves original files while changing output format
+  - Format comparison table and usage examples in updated documentation
+  - Supports GIF (default), MP4 (video platforms), WebM (web optimization) output formats

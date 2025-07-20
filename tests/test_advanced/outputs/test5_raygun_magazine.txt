@@ -1,0 +1,63 @@
+
+
+  Test 5: Raygun Magazine Style (1990s)
+
+
+
+
+                                                                            /\
+                                                                      BREAK/  \
+                                              /\                          /    \
+                                             /  \                        /  ◊◊  \
+                                            /    \                      /  ◊  ◊  \
+                                   ╭───────────────────────────────────/◊──THE◊───\─────────────╮
+                                   │ ████ INITIATING: DISINTEGRATE_F9 / S◊◊BIEN◊ DU\ CORE ████ │
+                                   │ ENGINE: OPTIMO // PHASE DECAY │ /◊TCH:◊◊OBBL◊TE\β         │
+                                   ├────────────────────────╭────────────────────────────────────────────────────────────╮
+                                   │   /DUB.PROTOCOL: engage│ ████ INITIRULES:◊DISINTEGRATE_F9 /│SYMBIENT DUB CORE ████ │
+                                   │  / EROSION RATE: 63.6% │ ENGINE:◊OPTIMO◊// PHASEbDECAY │ PATCH: WOBBLITE_β         │
+         _   ______  _________ ______
+◊ B/S|◊/L/O__ \/  _/ _├────────────────────────────────────────────────────────────┤___/ / /___   
+/_/ |_/\___
+                                   │/  ◊◊    ◊◊     ◊◊   \  │   /DUB.PROTOCOL:◊engaged   \∴  GLYPH.GRIT: ▒▒▒▒▒▓▓░░       │
+                                   │◊   ⇘◊◊SYMBIENT MOD: DIS│OL/◊EROSIONMRATE:O63.6%  ◊   ∴  BPM: 119.87 ⬌ warbled       │
+                                  /│ ◊◊    ◊◊  ◊◊    ◊◊    \│ /  BASS FLOOR: ▓ ◊◊▓   ▓◊◊ ▓ \∴ delay ↻ 3.7s               │
+                                 /◊│   PATCH TIMELINE:  ◊   │/     ◊◊    ◊◊  ◊◊    ◊◊    ◊  \   │                        │
+                                /  │◊  ▸ INIT_00 ◊→  LOOP_A1/\→ ◊◊UTAT◊◊B2  ◊◊      ◊◊    ◊◊ \  │
+                               /   │ ◊◊▸ GHOST_D4 →  HYBRID/F7\→  ◊◊GENF◊◊W_F8  ◊◊    ◊◊      \ │
+                              /   ◊│   ▸◊❰ NOW:◊DISINTEGRA/E_F9◊◊    ◊◊    ◊◊  ◊◊    ◊◊    ◊◊  \│
+                             /     ├─────────────────────/──◊◊────◊◊────◊◊────◊◊────◊◊────◊◊────\
+                            /    ◊◊│ QUILT [DUBFIELD_Ø]:/    ◊◊◊ \  ◊◊    ◊◊      ◊◊    ◊◊   ◊◊ │\
+                           /  ◊◊   ╰──────╮╭──────╮╭───/──╮◊◊────◊◊╭───◊◊─╯  ◊◊  ◊◊    ◊◊     ◊◊  \
+                          /     ◊◊    ◊◊  │ DROP  │ DI/T  │◊P◊◊SE │◊◊UBS ◊◊    ◊◊    ◊◊    ◊◊   ◊◊ \
+                         /   ◊◊    ◊◊    ◊│  ▓▓◊◊ │◊▒/▒▒ ◊◊◊ ≋≋≋◊◊│ \▯◊◊  │ ◊◊    ◊◊    ◊◊     ◊◊  \
+                        /      ◊◊    ◊◊   │◊◊↓↓  ◊│ / ~◊◊ │  ◊◊∴  │◊◊░░░ ◊◊    ◊◊    ◊◊    ◊◊    ◊◊\
+                       /    ◊◊    ◊◊    ◊◊│   ◊◊  │/◊◊   ◊◊◊   ◊◊◊│  ◊◊   │◊◊    ◊◊    ◊◊    ◊◊     \
+                      /  ◊◊    ◊◊  ╭──────╯╰──────/___________________________________________________\
+                     /     ◊◊    ◊◊│ FLUX  │ GRAIN │◊SHDO|◊│ |HASE │ C____||____        |   |
+                    /______________│__░░___│_▓▒▒▓__│__⌀⌀⌀|_│_|⌇⌇⌇__│_/☑☑\ ||    \       |   |
+                           |   |   │  ≋≋___│|▓▒▒▓_ │  …  || │||≡≡≡  / ⇌⇌⇌ ||     \      |   |
+                           |   |   │   /   │||    \│     |___||    / │    ||      \     |___|
+                           |   |   ╰──────╮╭──────╮╭────/─╮╭──\───/╭───🏰🏰||  🏰🏰  \   /     \
+                           |___|     /    │ BLEED │ MUT/  x🌳🌳\E/D │x🌳🌳S|| │x🌳🌳 \ / x🌳🌳 \
+                          /     \   /    x│||… 🏰🏰 │\ ☐/xxxx\/xxxxx||xxxxx\/xxxx\
+                         /  x🌳🌳\ /   x🌳🌳 |│  ⌛⌛x \│/ /🌳🌳 \│  ~~xxxxxx||xxxx🦜🦜       \
+                        /xxxx\/xxxxx||xxxx│\/xxxx\│ /     │     🏃🏃♂ 🏃🏃♀ 🏃🏃♂ 🏃🏃♀  || 🏃🏃♂ 🏃🏃♀ 🏃🏃♂ 🏃🏃♀           \
+                       /         xx╰──────╯╰──────╯/──────╯╰─────xxxxx||xxxx🌊🌊           \
+                      /           🏃🏃♂ 🏃🏃♀ 🏃🏃♂ 🏃🏃♀ /|| 🏃🏃♂ 🏃🏃♀ 🏃🏃♂ xxx🌊🌊|| xxx🌊🌊 \           \
+                     /             xxxxx||xxxx🌊🌊           \     xxx🌊🌊 ||  xxx🌊🌊
+                    /               xxx🌊🌊|| xxx🌊🌊             \ xxx🌊🌊  ||   xxx🌊🌊
+                                   xxx🌊🌊 ||  xxx🌊🌊             xxx🌊🌊   ||    xxx🌊🌊
+                                  xxx🌊🌊  ||   xxx🌊🌊           xxx🌊🌊    ||     xxx🌊🌊
+                                 xxx🌊🌊   ||    xxx🌊🌊         xxx🌊🌊     ||      xxx🌊🌊
+                                xxx🌊🌊    ||     xxx🌊🌊       xxx🌊🌊      ||       xxx🌊🌊
+                               xxx🌊🌊     ||      xxx🌊🌊     xxx🌊🌊       ||        xxx🌊🌊
+                              xxx🌊🌊      ||       xxx🌊🌊   xxx🌊🌊        ||         xxx🌊🌊
+                             xxx🌊🌊       ||        xxx🌊🌊 xxx🌊🌊         ||          xxx🌊🌊
+                            xxx🌊🌊        ||         xxxxxxx🌊🌊          ||           xxx🌊🌊
+                           xxx🌊🌊         ||          xxxxx🌊🌊           ||            xxx🌊🌊
+                          xxx🌊🌊          ||           xxx🌊🌊            ||             xxx🌊🌊
+                         xxx🌊🌊           ||          xxx🌊🌊🌊🌊           ||              xxx🌊🌊
+                        xxx🌊🌊            ||         xxx🌊🌊xx🌊🌊          ||               xxx🌊🌊
+  Raygun: Deconstructed typography, overlapping chaos, anti-grid rebellion               xxx🌊🌊
+                      xxx🌊🌊              ||       xxx🌊🌊   xxx🌊🌊        ||                 xxx🌊🌊
