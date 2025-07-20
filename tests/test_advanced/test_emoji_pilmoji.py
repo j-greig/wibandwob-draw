@@ -29,32 +29,50 @@ Symbols: ✨ 💫 🔮 ⚡ 🌟 💎 🔥
 WibWob kaomoji: /ᐠ｡ꞈ｡ᐟ\\ つ◕‿◕つ
     """
     
-    # Create image
-    img_width = 600
-    img_height = 300
+    # Create retina-quality image - 6x original size for true retina resolution
+    img_width = 3600   # 600 * 6 for retina quality
+    img_height = 1800  # 300 * 6 for retina quality
     bg_color = (25, 0, 51)  # Dark purple
     text_color = (255, 255, 255)  # White
     
     with Image.new('RGB', (img_width, img_height), bg_color) as image:
         
-        # Try to load a font
-        try:
-            font = ImageFont.truetype("/System/Library/Fonts/Helvetica.ttc", 20)
-        except:
+        # Try to load high-quality font at retina size
+        font = None
+        font_size = 120  # 20 * 6 for crisp retina rendering
+        
+        font_paths = [
+            "fonts/Wibwob-Mono-Reg.ttf",  # WibWob Mono first priority
+            "/System/Library/Fonts/Helvetica.ttc",
+            "/System/Library/Fonts/Arial.ttf", 
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "C:\\Windows\\Fonts\\arial.ttf"
+        ]
+        
+        for font_path in font_paths:
             try:
-                font = ImageFont.load_default()
+                font = ImageFont.truetype(font_path, font_size)
+                print(f"Using font: {font_path} at size {font_size}")
+                break
             except:
-                font = None
+                continue
         
-        # Use Pilmoji to render text with emoji
-        with Pilmoji(image) as pilmoji:
-            pilmoji.text((10, 10), emoji_text.strip(), text_color, font)
+        if font is None:
+            print("No TrueType font found, using default")
+            font = ImageFont.load_default()
         
-        # Save the image
+        # Use Pilmoji with retina-quality parameters
+        with Pilmoji(image, emoji_scale_factor=1.2, emoji_position_offset=(0, -2)) as pilmoji:
+            pilmoji.text((60, 60), emoji_text.strip(), text_color, font)  # 10*6, 10*6
+        
+        # Save the image with retina-quality settings
         output_path = "outputs/emoji_pilmoji_test.png"
         os.makedirs("outputs", exist_ok=True)
-        image.save(output_path)
-        print(f"Emoji image with pilmoji saved to: {output_path}")
+        
+        # Save with high DPI and quality settings for retina displays
+        image.save(output_path, dpi=(300, 300), quality=95, optimize=True)
+        print(f"Retina-quality emoji image saved to: {output_path}")
+        print(f"Resolution: {img_width}x{img_height} at 300 DPI")
         
         return output_path
 
