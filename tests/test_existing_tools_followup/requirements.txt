@@ -1,0 +1,5 @@
+asciimatics>=1.15.0
+pyfiglet>=0.8.post1
+typer>=0.9.0
+colorama>=0.4.6
+pillow>=10.0.0
