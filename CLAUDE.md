@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**WibWobDraw** is an LLM-friendly Python CLI tool for creating ASCII art. The project is currently in the research/planning phase with comprehensive technical architecture documented but no implementation code yet.
+**WibWob Draw** is an LLM-friendly Python CLI tool for creating ASCII art. The project has progressed from research to active development with comprehensive test suites demonstrating core capabilities using Asciimatics as the rendering engine.
 
 ## Memories
 - The project/tool name is 'Wib&Wob Draw'
@@ -13,10 +13,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Development Commands
 
-**Note**: Implementation not yet begun. When Python code is added, typical commands will be:
-- `python -m pytest` - Run tests (when test framework is added)
-- `python -m wibwobdraw --help` - CLI help (when CLI is implemented)
-- `pip install -e .` - Development install (when setup.py is created)
+**Current Test Commands** (use `uv` for Python dependency management):
+- `cd tests/test_advanced && uv run --with asciimatics,pillow test_design_movements.py test N` - Run specific design movement test (N=1-13)
+- `cd tests/test_advanced && uv run --with pillow generate_retina_outputs.py` - Generate high-res retina versions
+- `cd tests/recordings && ./record_all.sh` - Record VHS terminal demos
+
+**Future Implementation** (when core library is built):
+- `python -m wibwobdraw --help` - CLI help
+- `pip install -e .` - Development install
 
 ## Architecture and Design Decisions
 
