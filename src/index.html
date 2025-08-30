@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Art Editor</title>
+    <style>
+        @font-face {
+            font-family: 'Perfect DOS VGA';
+            src: url('https://unpkg.com/perfect-dos-vga-437/fonts/Perfect%20DOS%20VGA%20437.ttf') format('truetype');
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000;
+            color: #c0c0c0;
+            font-family: 'Perfect DOS VGA', 'Courier New', monospace;
+            font-size: 16px;
+            line-height: 1;
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        #app {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #canvas-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .ascii-canvas {
+            background: #000;
+            color: #c0c0c0;
+            white-space: pre;
+            cursor: crosshair;
+            user-select: none;
+            font-family: inherit;
+            font-size: inherit;
+            line-height: 1.2;
+            letter-spacing: 0;
+        }
+
+        .ui-panel {
+            background: #000;
+            border: 1px solid #c0c0c0;
+            padding: 0;
+        }
+
+        .menu-bar {
+            border-bottom: 1px solid #c0c0c0;
+            padding: 2px 0;
+            display: flex;
+        }
+
+        .menu-item {
+            padding: 0 8px;
+            cursor: pointer;
+        }
+
+        .menu-item:hover {
+            background: #c0c0c0;
+            color: #000;
+        }
+
+        .status-bar {
+            border-top: 1px solid #c0c0c0;
+            padding: 2px 8px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .tool-palette {
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #000;
+            border: 1px solid #c0c0c0;
+            padding: 4px;
+        }
+
+        .tool-button {
+            width: 32px;
+            height: 32px;
+            border: 1px solid #c0c0c0;
+            background: #000;
+            color: #c0c0c0;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 2px;
+        }
+
+        .tool-button:hover,
+        .tool-button.active {
+            background: #c0c0c0;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div id="app"></div>
+</body>
+</html>
